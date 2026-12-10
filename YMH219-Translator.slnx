@@ -1,8 +1,7 @@
 <Solution>
   <Folder Name="/screenshots/" />
-  <Folder Name="/Solution Items/" />
   <Folder Name="/Çözüm Öğeleri/">
-    <File Path="README" />
+    <File Path="README.md" />
   </Folder>
   <Project Path="YMH219-Translator/YMH219-Translator.csproj" />
 </Solution>
